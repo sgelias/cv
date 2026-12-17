@@ -245,10 +245,10 @@ msgstr ""
 #: src/public-software.md:11
 msgid ""
 "[GitHub](https://github.com/LepistaBioinformatics/zombie-crab-project) "
-"[Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/)"
+"[Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/) <a class=\"transfer-flag\" href=\"https://github.com/Biotrop\" data-tip=\"Ownership transferred to BIOTROP (github.com/Biotrop)\">Transferred</a>"
 msgstr ""
 "[GitHub](https://github.com/LepistaBioinformatics/zombie-crab-project) "
-"[Documentação](https://lepistabioinformatics.github.io/zombie-crab-project/)"
+"[Documentação](https://lepistabioinformatics.github.io/zombie-crab-project/) <a class=\"transfer-flag\" href=\"https://github.com/Biotrop\" data-tip=\"Titularidade transferida para a BIOTROP (github.com/Biotrop)\">Transferido</a>"
 
 #: src/public-software.md:15
 msgid "crab-shell-proxy"
@@ -290,11 +290,11 @@ msgstr ""
 msgid ""
 "[GitHub](https://github.com/LepistaBioinformatics/crab-shell-proxy) "
 "[Documentation](https://lepistabioinformatics.github.io/zombie-crab-"
-"project/50-crab-shell-proxy.html)"
+"project/50-crab-shell-proxy.html) <a class=\"transfer-flag\" href=\"https://github.com/Biotrop\" data-tip=\"Ownership transferred to BIOTROP (github.com/Biotrop)\">Transferred</a>"
 msgstr ""
 "[GitHub](https://github.com/LepistaBioinformatics/crab-shell-proxy) "
 "[Documentação](https://lepistabioinformatics.github.io/zombie-crab-"
-"project/50-crab-shell-proxy.html)"
+"project/50-crab-shell-proxy.html) <a class=\"transfer-flag\" href=\"https://github.com/Biotrop\" data-tip=\"Titularidade transferida para a BIOTROP (github.com/Biotrop)\">Transferido</a>"
 
 #: src/public-software.md:25
 msgid "crab-exoskeleton-webapp"
@@ -333,11 +333,11 @@ msgstr ""
 msgid ""
 "[GitHub](https://github.com/LepistaBioinformatics/crab-exoskeleton-webapp) "
 "[Documentation](https://lepistabioinformatics.github.io/zombie-crab-"
-"project/52-crab-exoskeleton-webapp.html)"
+"project/52-crab-exoskeleton-webapp.html) <a class=\"transfer-flag\" href=\"https://github.com/Biotrop\" data-tip=\"Ownership transferred to BIOTROP (github.com/Biotrop)\">Transferred</a>"
 msgstr ""
 "[GitHub](https://github.com/LepistaBioinformatics/crab-exoskeleton-webapp) "
 "[Documentação](https://lepistabioinformatics.github.io/zombie-crab-"
-"project/52-crab-exoskeleton-webapp.html)"
+"project/52-crab-exoskeleton-webapp.html) <a class=\"transfer-flag\" href=\"https://github.com/Biotrop\" data-tip=\"Titularidade transferida para a BIOTROP (github.com/Biotrop)\">Transferido</a>"
 
 #: src/public-software.md:35
 msgid "crab-ganglion-harness"
@@ -380,11 +380,11 @@ msgstr ""
 msgid ""
 "[GitHub](https://github.com/LepistaBioinformatics/crab-ganglion-harness) "
 "[Documentation](https://lepistabioinformatics.github.io/zombie-crab-"
-"project/51-crab-ganglion-harness.html)"
+"project/51-crab-ganglion-harness.html) <a class=\"transfer-flag\" href=\"https://github.com/Biotrop\" data-tip=\"Ownership transferred to BIOTROP (github.com/Biotrop)\">Transferred</a>"
 msgstr ""
 "[GitHub](https://github.com/LepistaBioinformatics/crab-ganglion-harness) "
 "[Documentação](https://lepistabioinformatics.github.io/zombie-crab-"
-"project/51-crab-ganglion-harness.html)"
+"project/51-crab-ganglion-harness.html) <a class=\"transfer-flag\" href=\"https://github.com/Biotrop\" data-tip=\"Titularidade transferida para a BIOTROP (github.com/Biotrop)\">Transferido</a>"
 
 #: src/public-software.md:45
 msgid "harness-sphere"
@@ -422,11 +422,11 @@ msgstr ""
 msgid ""
 "[GitHub](https://github.com/LepistaBioinformatics/harness-sphere) "
 "[Documentation](https://lepistabioinformatics.github.io/zombie-crab-"
-"project/53-harness-sphere.html)"
+"project/53-harness-sphere.html) <a class=\"transfer-flag\" href=\"https://github.com/Biotrop\" data-tip=\"Ownership transferred to BIOTROP (github.com/Biotrop)\">Transferred</a>"
 msgstr ""
 "[GitHub](https://github.com/LepistaBioinformatics/harness-sphere) "
 "[Documentação](https://lepistabioinformatics.github.io/zombie-crab-"
-"project/53-harness-sphere.html)"
+"project/53-harness-sphere.html) <a class=\"transfer-flag\" href=\"https://github.com/Biotrop\" data-tip=\"Titularidade transferida para a BIOTROP (github.com/Biotrop)\">Transferido</a>"
 
 #: src/public-software.md:55
 msgid "crab-mangrove-network"
@@ -468,11 +468,11 @@ msgstr ""
 msgid ""
 "[GitHub](https://github.com/LepistaBioinformatics/crab-mangrove-network) "
 "[Documentation](https://lepistabioinformatics.github.io/zombie-crab-"
-"project/54-crab-mangrove-network.html)"
+"project/54-crab-mangrove-network.html) <a class=\"transfer-flag\" href=\"https://github.com/Biotrop\" data-tip=\"Ownership transferred to BIOTROP (github.com/Biotrop)\">Transferred</a>"
 msgstr ""
 "[GitHub](https://github.com/LepistaBioinformatics/crab-mangrove-network) "
 "[Documentação](https://lepistabioinformatics.github.io/zombie-crab-"
-"project/54-crab-mangrove-network.html)"
+"project/54-crab-mangrove-network.html) <a class=\"transfer-flag\" href=\"https://github.com/Biotrop\" data-tip=\"Titularidade transferida para a BIOTROP (github.com/Biotrop)\">Transferido</a>"
 
 #: src/public-software.md:65
 msgid "Mycelium API Gateway"
@@ -1074,7 +1074,7 @@ msgstr ""
 "Ciências da Vida e Bioinformática, abrangendo publicações de 2018 a 2024."
 
 #: src/publications.md:9
-msgid "GeneConnector: Unlocking the full potential of Genbank metadata"
+msgid "1. GeneConnector: Unlocking the full potential of Genbank metadata"
 msgstr ""
 
 #: src/publications.md:13
@@ -1095,7 +1095,7 @@ msgstr ""
 
 #: src/publications.md:25
 msgid ""
-"Neotropical Studies on Hymenochaetaceae: Unveiling the Diversity and "
+"2. Neotropical Studies on Hymenochaetaceae: Unveiling the Diversity and "
 "Endemicity of Phellinotus"
 msgstr ""
 
@@ -1113,7 +1113,7 @@ msgstr ""
 
 #: src/publications.md:41
 msgid ""
-"Reinstatement and phylogenetic allocation of the palm rust genus Cerradoa in "
+"3. Reinstatement and phylogenetic allocation of the palm rust genus Cerradoa in "
 "the Pucciniaceae, and establishment of Pseudocerradoa, gen. nov"
 msgstr ""
 
@@ -1130,7 +1130,7 @@ msgstr ""
 
 #: src/publications.md:57
 msgid ""
-"Phytophthora theobromicola sp. nov.: A New Species Causing Black Pod Disease "
+"4. Phytophthora theobromicola sp. nov.: A New Species Causing Black Pod Disease "
 "on Cacao in Brazil"
 msgstr ""
 
@@ -1153,7 +1153,7 @@ msgstr ""
 
 #: src/publications.md:73
 msgid ""
-"Studies on the biogeography of Phellinotus piptadeniae (Hymenochaetales, "
+"5. Studies on the biogeography of Phellinotus piptadeniae (Hymenochaetales, "
 "Basidiomycota): Expanding the knowledge on its distribution and clarifying "
 "hosts relationships"
 msgstr ""
@@ -1175,7 +1175,7 @@ msgstr ""
 
 #: src/publications.md:89
 msgid ""
-"Moniliophthora perniciosa, the mushroom causing witches's broom disease of "
+"6. Moniliophthora perniciosa, the mushroom causing witches's broom disease of "
 "cacao: Insights into its taxonomy, ecology and host range in Brazil"
 msgstr ""
 
@@ -1192,7 +1192,7 @@ msgstr ""
 
 #: src/publications.md:105
 msgid ""
-"A new section, Lactifluus section Neotropicus (Russulaceae), and two new "
+"7. A new section, Lactifluus section Neotropicus (Russulaceae), and two new "
 "Lactifluus species from the Atlantic Forest, Brazil"
 msgstr ""
 
@@ -1208,7 +1208,7 @@ msgstr ""
 
 #: src/publications.md:121
 msgid ""
-"Phaeochorellaceae, Diaporthales: a new fungal family and a re-appraisal of "
+"8. Phaeochorellaceae, Diaporthales: a new fungal family and a re-appraisal of "
 "Phaeochorella species."
 msgstr ""
 
@@ -1228,7 +1228,7 @@ msgstr ""
 
 #: src/publications.md:137
 msgid ""
-"Phylogenetic Relationships of Phaeochorella Parinarii and Recognition of a "
+"9. Phylogenetic Relationships of Phaeochorella Parinarii and Recognition of a "
 "New Family, Phaeochorellaceae (Diaporthales)"
 msgstr ""
 
@@ -1244,7 +1244,7 @@ msgstr ""
 
 #: src/publications.md:153
 msgid ""
-"Taxonomy, phylogeny, and divergence time estimation for Apiosphaeria "
+"10. Taxonomy, phylogeny, and divergence time estimation for Apiosphaeria "
 "guaranitica, a neotropical parasite on bignoniaceous hosts."
 msgstr ""
 
@@ -1263,7 +1263,7 @@ msgid ""
 msgstr ""
 
 #: src/publications.md:169
-msgid "Crossopsorella, a new tropical genus of rust fungi"
+msgid "11. Crossopsorella, a new tropical genus of rust fungi"
 msgstr ""
 
 #: src/publications.md:173
@@ -1290,7 +1290,7 @@ msgstr ""
 
 #: src/publications.md:189
 msgid ""
-"Inhibition of matrix metalloproteinases-2 and -9 prevents cognitive "
+"1. Inhibition of matrix metalloproteinases-2 and -9 prevents cognitive "
 "impairment induced by pneumococcal meningitis in Wistar rats"
 msgstr ""
 
@@ -1312,7 +1312,7 @@ msgstr ""
 
 #: src/publications.md:205
 msgid ""
-"Klebsiella pneumoniae meningitis induces memory impairment and increases pro-"
+"2. Klebsiella pneumoniae meningitis induces memory impairment and increases pro-"
 "inflammatory host response in the central nervous system of Wistar rats"
 msgstr ""
 
@@ -1331,7 +1331,7 @@ msgstr ""
 
 #: src/publications.md:221
 msgid ""
-"Inhibition of indoleamine 2,3-dioxygenase prevented cognitive impairment in "
+"3. Inhibition of indoleamine 2,3-dioxygenase prevented cognitive impairment in "
 "adult Wistar rats subjected to pneumococcal meningitis"
 msgstr ""
 
@@ -1355,7 +1355,7 @@ msgstr ""
 
 #: src/publications.md:237
 msgid ""
-"Pathophysiology of bacterial infection of the central nervous system and its "
+"4. Pathophysiology of bacterial infection of the central nervous system and its "
 "putative role in the pathogenesis of behavioral changes"
 msgstr ""
 
@@ -1372,7 +1372,7 @@ msgid ""
 msgstr ""
 
 #: src/publications.md:253
-msgid "Pathophysiology of neonatal acute bacterial meningitis"
+msgid "5. Pathophysiology of neonatal acute bacterial meningitis"
 msgstr ""
 
 #: src/publications.md:257
@@ -1389,7 +1389,7 @@ msgstr ""
 
 #: src/publications.md:269
 msgid ""
-"Role of oxidative stress in the pathophysiology of pneumococcal meningitis"
+"6. Role of oxidative stress in the pathophysiology of pneumococcal meningitis"
 msgstr ""
 
 #: src/publications.md:273

@@ -8,7 +8,7 @@ An open-source platform that gives every user their own real, isolated AI agent 
 
 <div class="pills">
 
-[GitHub](https://github.com/LepistaBioinformatics/zombie-crab-project) [Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/)
+[GitHub](https://github.com/LepistaBioinformatics/zombie-crab-project) [Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/) <a class="transfer-flag" href="https://github.com/Biotrop" data-tip="Ownership transferred to BIOTROP (github.com/Biotrop)">Transferred</a>
 
 </div>
 
@@ -18,7 +18,7 @@ The Go orchestrator at the centre of the Zombie Crab stack. For every request, i
 
 <div class="pills">
 
-[GitHub](https://github.com/LepistaBioinformatics/crab-shell-proxy) [Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/50-crab-shell-proxy.html)
+[GitHub](https://github.com/LepistaBioinformatics/crab-shell-proxy) [Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/50-crab-shell-proxy.html) <a class="transfer-flag" href="https://github.com/Biotrop" data-tip="Ownership transferred to BIOTROP (github.com/Biotrop)">Transferred</a>
 
 </div>
 
@@ -28,7 +28,7 @@ The chat web application of the Zombie Crab stack, through which members talk to
 
 <div class="pills">
 
-[GitHub](https://github.com/LepistaBioinformatics/crab-exoskeleton-webapp) [Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/52-crab-exoskeleton-webapp.html)
+[GitHub](https://github.com/LepistaBioinformatics/crab-exoskeleton-webapp) [Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/52-crab-exoskeleton-webapp.html) <a class="transfer-flag" href="https://github.com/Biotrop" data-tip="Ownership transferred to BIOTROP (github.com/Biotrop)">Transferred</a>
 
 </div>
 
@@ -38,7 +38,7 @@ The agent runtime written for the Zombie Crab project and now its default harnes
 
 <div class="pills">
 
-[GitHub](https://github.com/LepistaBioinformatics/crab-ganglion-harness) [Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/51-crab-ganglion-harness.html)
+[GitHub](https://github.com/LepistaBioinformatics/crab-ganglion-harness) [Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/51-crab-ganglion-harness.html) <a class="transfer-flag" href="https://github.com/Biotrop" data-tip="Ownership transferred to BIOTROP (github.com/Biotrop)">Transferred</a>
 
 </div>
 
@@ -48,7 +48,7 @@ A single-binary OpenTelemetry watcher, written in Rust, that turns the state of 
 
 <div class="pills">
 
-[GitHub](https://github.com/LepistaBioinformatics/harness-sphere) [Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/53-harness-sphere.html)
+[GitHub](https://github.com/LepistaBioinformatics/harness-sphere) [Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/53-harness-sphere.html) <a class="transfer-flag" href="https://github.com/Biotrop" data-tip="Ownership transferred to BIOTROP (github.com/Biotrop)">Transferred</a>
 
 </div>
 
@@ -58,7 +58,7 @@ An experimental federated memory network that lets agents share knowledge over t
 
 <div class="pills">
 
-[GitHub](https://github.com/LepistaBioinformatics/crab-mangrove-network) [Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/54-crab-mangrove-network.html)
+[GitHub](https://github.com/LepistaBioinformatics/crab-mangrove-network) [Documentation](https://lepistabioinformatics.github.io/zombie-crab-project/54-crab-mangrove-network.html) <a class="transfer-flag" href="https://github.com/Biotrop" data-tip="Ownership transferred to BIOTROP (github.com/Biotrop)">Transferred</a>
 
 </div>
 

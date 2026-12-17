@@ -6,7 +6,7 @@ The scientific trajectory presented herein is defined by two major professional 
 
 The following entries comprise scientific contributions within the fields of Life Sciences and Bioinformatics, covering publications from 2018 to 2024.
 
-### GeneConnector: Unlocking the full potential of Genbank metadata {.pub}
+### 1. GeneConnector: Unlocking the full potential of Genbank metadata {.pub}
 
 <div class="pub-meta">
 
@@ -22,7 +22,7 @@ IEEE Latin America Transactions, vol. 22, no. 2, pp. 99-105, Feb. 2024, doi: 10.
 
 </div>
 
-### Neotropical Studies on Hymenochaetaceae: Unveiling the Diversity and Endemicity of Phellinotus {.pub}
+### 2. Neotropical Studies on Hymenochaetaceae: Unveiling the Diversity and Endemicity of Phellinotus {.pub}
 
 <div class="pub-meta">
 
@@ -38,7 +38,7 @@ SALVADOR-MONTOYA, C. A. ; **ELIAS, S. G.** ; POPOFF, O. F. ; ROBLEDO, G. L. ; UR
 
 </div>
 
-### Reinstatement and phylogenetic allocation of the palm rust genus Cerradoa in the Pucciniaceae, and establishment of Pseudocerradoa, gen. nov {.pub}
+### 3. Reinstatement and phylogenetic allocation of the palm rust genus Cerradoa in the Pucciniaceae, and establishment of Pseudocerradoa, gen. nov {.pub}
 
 <div class="pub-meta">
 
@@ -54,7 +54,7 @@ EBINGHAUS, MALTE ; DOS SANTOS, MARIA D. M. ; SOUZA, ERICA S. C. ; BARNES, CHARLE
 
 </div>
 
-### Phytophthora theobromicola sp. nov.: A New Species Causing Black Pod Disease on Cacao in Brazil {.pub}
+### 4. Phytophthora theobromicola sp. nov.: A New Species Causing Black Pod Disease on Cacao in Brazil {.pub}
 
 <div class="pub-meta">
 
@@ -70,7 +70,7 @@ DECLOQUEMENT, J. ; RAMOS-SOBRINHO, R. ; **ELIAS, S. G.** ; BRITTO, D. S. ; PUIG,
 
 </div>
 
-### Studies on the biogeography of Phellinotus piptadeniae (Hymenochaetales, Basidiomycota): Expanding the knowledge on its distribution and clarifying hosts relationships {.pub}
+### 5. Studies on the biogeography of Phellinotus piptadeniae (Hymenochaetales, Basidiomycota): Expanding the knowledge on its distribution and clarifying hosts relationships {.pub}
 
 <div class="pub-meta">
 
@@ -86,7 +86,7 @@ Fungal Ecology, Volume 45, 2020, 100912, ISSN 1754-5048.
 
 </div>
 
-### Moniliophthora perniciosa, the mushroom causing witches's broom disease of cacao: Insights into its taxonomy, ecology and host range in Brazil {.pub}
+### 6. Moniliophthora perniciosa, the mushroom causing witches's broom disease of cacao: Insights into its taxonomy, ecology and host range in Brazil {.pub}
 
 <div class="pub-meta">
 
@@ -102,7 +102,7 @@ LISBOA, D. O. ; EVANS, H. C. ; ARAÚJO, J. P. M. ; **ELIAS, S. G.** ; BARRETO, R
 
 </div>
 
-### A new section, Lactifluus section Neotropicus (Russulaceae), and two new Lactifluus species from the Atlantic Forest, Brazil {.pub}
+### 7. A new section, Lactifluus section Neotropicus (Russulaceae), and two new Lactifluus species from the Atlantic Forest, Brazil {.pub}
 
 <div class="pub-meta">
 
@@ -118,7 +118,7 @@ DUQUE BARBOSA, J. A. ; DELGAT, L. ; **GALVÃO ELIAS, S.** ; VERBEKEN, A. ; NEVES
 
 </div>
 
-### Phaeochorellaceae, Diaporthales: a new fungal family and a re-appraisal of Phaeochorella species. {.pub}
+### 8. Phaeochorellaceae, Diaporthales: a new fungal family and a re-appraisal of Phaeochorella species. {.pub}
 
 <div class="pub-meta">
 
@@ -134,7 +134,7 @@ GUTERRES, D. C. ; **ELIAS, S. G.** ; SANTOS, M. D. M. ; SOUZA, B. C. P. ; ALMEID
 
 </div>
 
-### Phylogenetic Relationships of Phaeochorella Parinarii and Recognition of a New Family, Phaeochorellaceae (Diaporthales) {.pub}
+### 9. Phylogenetic Relationships of Phaeochorella Parinarii and Recognition of a New Family, Phaeochorellaceae (Diaporthales) {.pub}
 
 <div class="pub-meta">
 
@@ -150,7 +150,7 @@ GUTERRES, D. C. ; **GALVÃO-ELIAS, S.** ; SANTOS, M. D. M. ; SOUZA, B. C. P. ; A
 
 </div>
 
-### Taxonomy, phylogeny, and divergence time estimation for Apiosphaeria guaranitica, a neotropical parasite on bignoniaceous hosts. {.pub}
+### 10. Taxonomy, phylogeny, and divergence time estimation for Apiosphaeria guaranitica, a neotropical parasite on bignoniaceous hosts. {.pub}
 
 <div class="pub-meta">
 
@@ -166,7 +166,7 @@ GUTERRES, D. C. ; **GALVAO-ELIAS, S.** ; SOUZA, B. C. P. ; PINHO, D. B. ; SANTOS
 
 </div>
 
-### Crossopsorella, a new tropical genus of rust fungi {.pub}
+### 11. Crossopsorella, a new tropical genus of rust fungi {.pub}
 
 <div class="pub-meta">
 
@@ -186,7 +186,7 @@ SOUZA, E. S. C. ; AIME, M. C. ; **ELIAS, S. G.** ; PINHO, D. B. ; MILLER, R. N. 
 
 The following entries comprise scientific contributions within the field of Health Sciences, covering publications from 2013 to 2014.
 
-### Inhibition of matrix metalloproteinases-2 and -9 prevents cognitive impairment induced by pneumococcal meningitis in Wistar rats {.pub}
+### 1. Inhibition of matrix metalloproteinases-2 and -9 prevents cognitive impairment induced by pneumococcal meningitis in Wistar rats {.pub}
 
 <div class="pub-meta">
 
@@ -202,7 +202,7 @@ BARICHELLO, T. ; GENEROSO, J. S. ; MICHELON, C. M. ; SIMÕES, L. R. ; **ELIAS, S
 
 </div>
 
-### Klebsiella pneumoniae meningitis induces memory impairment and increases pro-inflammatory host response in the central nervous system of Wistar rats {.pub}
+### 2. Klebsiella pneumoniae meningitis induces memory impairment and increases pro-inflammatory host response in the central nervous system of Wistar rats {.pub}
 
 <div class="pub-meta">
 
@@ -218,7 +218,7 @@ BARICHELLO, T. ; SIMÕES, L. R. ; VALVASSORI, S. S. ; GENEROSO, J. S. ; AVELINE,
 
 </div>
 
-### Inhibition of indoleamine 2,3-dioxygenase prevented cognitive impairment in adult Wistar rats subjected to pneumococcal meningitis {.pub}
+### 3. Inhibition of indoleamine 2,3-dioxygenase prevented cognitive impairment in adult Wistar rats subjected to pneumococcal meningitis {.pub}
 
 <div class="pub-meta">
 
@@ -234,7 +234,7 @@ BARICHELLO, T. ; GENEROSO, J. S. ; SIMÕES, L. R. ; **ELIAS, S. G.** ; TASHIRO, 
 
 </div>
 
-### Pathophysiology of bacterial infection of the central nervous system and its putative role in the pathogenesis of behavioral changes {.pub}
+### 4. Pathophysiology of bacterial infection of the central nervous system and its putative role in the pathogenesis of behavioral changes {.pub}
 
 <div class="pub-meta">
 
@@ -250,7 +250,7 @@ BARICHELLO, T. ; GENEROSO, J. S. ; MILIOLI, G. ; **ELIAS, S. G.** ; TEIXEIRA, A.
 
 </div>
 
-### Pathophysiology of neonatal acute bacterial meningitis {.pub}
+### 5. Pathophysiology of neonatal acute bacterial meningitis {.pub}
 
 <div class="pub-meta">
 
@@ -266,7 +266,7 @@ BARICHELLO, T. ; FAGUNDES, G. D. ; GENEROSO, J. S. ; **ELIAS, S. G.** ; SIMÕES,
 
 </div>
 
-### Role of oxidative stress in the pathophysiology of pneumococcal meningitis {.pub}
+### 6. Role of oxidative stress in the pathophysiology of pneumococcal meningitis {.pub}
 
 <div class="pub-meta">
 

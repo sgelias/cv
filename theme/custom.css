@@ -226,14 +226,14 @@ html {
   color: #fff;
 }
 
-.content .pills a[href^="https://github.com/"]:not([href*="/blob/"]) {
+.content .pills a[href^="https://github.com/"]:not([href*="/blob/"]):not(.transfer-flag) {
   --pill-icon: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z'/></svg>");
   background: #24292f;
   border-color: #24292f;
   color: #fff;
 }
 
-.content .pills a[href^="https://github.com/"]:not([href*="/blob/"]):hover {
+.content .pills a[href^="https://github.com/"]:not([href*="/blob/"]):not(.transfer-flag):hover {
   background: #fff;
   color: #24292f;
 }
@@ -424,9 +424,6 @@ html {
     margin: 0.4em 0;
   }
 
-
-
-
   .cv-lang-switch {
     display: none !important;
   }
@@ -452,8 +449,139 @@ html {
   }
 }
 
-html.coal .content .pills a[href^="https://github.com/"]:not([href*="/blob/"]),
-html.navy .content .pills a[href^="https://github.com/"]:not([href*="/blob/"]),
-html.ayu .content .pills a[href^="https://github.com/"]:not([href*="/blob/"]) {
+html.coal .content .pills a[href^="https://github.com/"]:not([href*="/blob/"]):not(.transfer-flag),
+html.navy .content .pills a[href^="https://github.com/"]:not([href*="/blob/"]):not(.transfer-flag),
+html.ayu .content .pills a[href^="https://github.com/"]:not([href*="/blob/"]):not(.transfer-flag) {
   border-color: #6e7681;
+}
+
+/* Selo discreto de titularidade transferida (projetos do Zombie Crab, hoje da BIOTROP); tooltip ao passar o mouse */
+.content .pills a.transfer-flag,
+.content .pills a.transfer-flag:link,
+.content .pills a.transfer-flag:visited {
+  --pill-icon: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M5.22 14.78a.75.75 0 0 0 1.06-1.06L4.56 12h8.69a.75.75 0 0 0 0-1.5H4.56l1.72-1.72a.75.75 0 0 0-1.06-1.06l-3 3a.75.75 0 0 0 0 1.06zm5.56-6.5a.75.75 0 1 1-1.06-1.06l1.72-1.72H2.75a.75.75 0 0 1 0-1.5h8.69L9.72 2.28a.75.75 0 0 1 1.06-1.06l3 3a.75.75 0 0 1 0 1.06z'/></svg>");
+  position: relative;
+  border: 1px dashed var(--cv-muted);
+  background: transparent;
+  color: var(--cv-muted);
+  font-weight: 500;
+}
+
+.content .pills a.transfer-flag:hover,
+.content .pills a.transfer-flag:focus-visible {
+  border-color: var(--cv-link);
+  background: transparent;
+  color: var(--cv-link);
+}
+
+.content .pills a.transfer-flag::after {
+  content: attr(data-tip);
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 8px);
+  transform: translateX(-50%);
+  padding: 0.4em 0.7em;
+  border-radius: 0.4em;
+  background: #18181b;
+  color: #fff;
+  font-weight: 500;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.15s;
+  z-index: 10;
+}
+
+.content .pills a.transfer-flag:hover::after,
+.content .pills a.transfer-flag:focus-visible::after {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media print {
+  .content .pills a.transfer-flag::after {
+    display: none;
+  }
+}
+
+/* Menu lateral: mesmo fundo do conteúdo, capítulos como pills levemente arredondadas */
+.sidebar {
+  --sidebar-bg: var(--bg);
+  --sidebar-fg: var(--fg);
+  --sidebar-active: var(--cv-heading);
+  --sidebar-header-border-color: var(--cv-border);
+  border-inline-end: 1px solid var(--cv-border);
+}
+
+.sidebar .sidebar-scrollbox {
+  padding: 1.2em 0.9em;
+}
+
+.sidebar .chapter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+}
+
+.sidebar .chapter > li.chapter-item {
+  margin: 0;
+}
+
+.sidebar .chapter > li.chapter-item > .chapter-link-wrapper > a {
+  flex: 1;
+  display: block;
+  padding: 0.55em 0.95em;
+  border: 1px solid var(--cv-border);
+  border-radius: 0.6em;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--fg);
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.sidebar .chapter > li.chapter-item > .chapter-link-wrapper > a:hover {
+  border-color: var(--cv-heading);
+  background: color-mix(in srgb, var(--cv-heading) 10%, transparent);
+  color: var(--cv-heading);
+}
+
+.sidebar .chapter > li.chapter-item > .chapter-link-wrapper > a.active {
+  border-color: var(--cv-heading);
+  background: var(--cv-heading);
+  color: #fff;
+}
+
+/* Seções da página atual, abaixo da pill ativa */
+.sidebar .on-this-page {
+  margin: 0.5em 0 0.4em 0.9em;
+  padding-left: 0.7em;
+  border-inline-start: 2px solid var(--cv-border);
+}
+
+.sidebar .on-this-page .section {
+  padding-inline-start: 0.8em;
+  line-height: 1.6em;
+}
+
+.sidebar .on-this-page li.header-item {
+  margin-block-start: 0.15em;
+}
+
+.sidebar .on-this-page a.header-in-summary {
+  display: block;
+  padding: 0.1em 0.5em;
+  border-radius: 0.4em;
+  font-size: 0.95em;
+  color: var(--cv-muted);
+}
+
+.sidebar .on-this-page a.header-in-summary:hover {
+  background: color-mix(in srgb, var(--cv-heading) 8%, transparent);
+  color: var(--cv-heading);
+}
+
+.sidebar .on-this-page a.current-header {
+  color: var(--cv-heading);
+  font-weight: 600;
 }
