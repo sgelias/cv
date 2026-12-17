@@ -585,3 +585,11 @@ html.ayu .content .pills a[href^="https://github.com/"]:not([href*="/blob/"]):no
   color: var(--cv-heading);
   font-weight: 600;
 }
+
+/* Subtítulo logo abaixo de um título de seção */
+.content .section-subtitle p {
+  margin: -0.6em 0 1.2em;
+  color: var(--cv-muted);
+  font-size: 0.9em;
+  font-style: italic;
+}
